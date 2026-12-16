@@ -44,7 +44,9 @@ A clean, professional single-page website for jojaro LLC parent company and its 
 ## Live Website
 
 **Production URL:** https://jojaro.com
-**Hosting:** IONOS with SSL Certificate
+**Hosting:** GitHub Pages (free), served from the `main` branch of this repository. HTTPS is provided by GitHub Pages.
+**DNS:** IONOS. A records for jojaro.com point to GitHub Pages; www redirects to jojaro.com.
+**Email:** jojaro.com mailboxes are hosted at IONOS.
 **Repository:** https://github.com/bastille1961/jojaro-website
 
 ## To View Locally
@@ -53,25 +55,18 @@ Simply open `index.html` in any web browser.
 
 ## To Deploy
 
-Upload both `index.html` and `styles.css` to your web hosting service. The files should be in the same directory.
-
-### Current Deployment Setup
-- **Hosting Provider:** IONOS
-- **Protocol:** SFTP (Port 22)
-- **Domain:** jojaro.com
-- **SSL:** Enabled (HTTPS)
-- **Auto-deployment:** Via GitHub repository
+Push to `main`. GitHub Pages publishes the change within a few minutes. The `CNAME` file must stay in the repository or the custom domain is lost.
 
 ## Customization Notes
 
-Before deploying, you **MUST** update the contact email addresses:
+Contact email addresses used on the site:
 - **traders@jojaro.com** - For jojaro traders retail inquiries
 - **services@jojaro.com** - For jojaro services technical writing/consulting
 - **info@jojaro.com** - For general inquiries to jojaro LLC
 
 You may also want to:
 - Add actual phone numbers if desired
-- Update copyright year if needed
+- The footer year updates itself from the visitor's clock
 - Add more details about jojaro traders retail operations as they develop
 - Add any additional projects or qualifications for jojaro services
 
