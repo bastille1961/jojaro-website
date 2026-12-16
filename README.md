@@ -34,8 +34,9 @@ A clean, professional single-page website for jojaro LLC parent company and its 
 - Online store operations
 
 ### jojaro services
-- 12 years pharmaceutical manufacturing (FDA) experience
-- Aviation background (Army, commercial helicopter pilot)
+- Thirteen years of operations leadership in pharmaceutical, biotechnology and medical device manufacturing (1997-2010)
+- Independent technical writing practice since 2014
+- Aviation background (retired Army CW2, CH-47D maintenance test pilot, FAA commercial helicopter pilot)
 - Technical writing for FAA-regulated aviation companies
 - Recent projects: Trax, Amerijet, Biorep Technologies
 - Specialization in regulated industries (FDA & FAA)
